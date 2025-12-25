@@ -1,0 +1,5 @@
+{
+  "name": "Zootopia Simulation Observer (ZSO) V1.0",
+  "description": "A high-fidelity monitoring and intervention dashboard for an LLM-driven multi-agent Zootopia simulation, featuring deep agent cognition tracking and world entropy management.",
+  "requestFramePermissions": []
+}
